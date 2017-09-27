@@ -1,0 +1,13 @@
+Issue:
+
+Jobs waiting for input. 
+
+Solution:
+Wrap the input in a timeout:
+To permit only specific users to promote set the submitter list (comma separated list of user ids).
+
+   stage('deploy-test') {
+    timeout(time: 10, unit: 'MINUTES') {
+      input message: "Deployment to test?", submitter: 'test'
+    }
+   }
