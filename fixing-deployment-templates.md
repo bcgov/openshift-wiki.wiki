@@ -65,3 +65,14 @@ OpenShift/Templates/land-designations-deployment-template.json
   			"name": "APP_DEPLOYMENT_TAG",
 
 
+oc project moe-land-designations-test
+oc policy add-role-to-user system:image-puller system:serviceaccount:moe-land-designations-test:default -n moe-land-designations-tools
+
+oc process -f OpenShift/Templates/land-designations-deployment-template.json -p APP_DEPLOYMENT_TAG=test | oc create -f -
+
+
+
+oc process -f OpenShift/Templates/land-designations-deployment-template.json -p APP_DEPLOYMENT_TAG=test | oc create -f -
+
+
+oc create imagestream rshiny-moe-land-designations -n moe-land-designations-tools
