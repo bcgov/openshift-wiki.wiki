@@ -15,9 +15,15 @@ If verification step works swith the BDD stage to run on master node.
 Example:
 
 `node('master') {`
+
 	`stage('validation') {`
+
         `dir('navunit') {`
+
             `sh './gradlew --debug --stacktrace phantomJsTest'`
+
         `}`
+
     `}`
+
 `}`
