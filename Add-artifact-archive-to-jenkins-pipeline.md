@@ -8,6 +8,7 @@ Add an archive stage to your pipeline.
 Example:
 
   // Archive the built artifacts
+
   archive (allowEmptyArchive: true, includes: 'report/*.html')
 
 
