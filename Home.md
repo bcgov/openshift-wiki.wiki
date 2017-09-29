@@ -2,8 +2,8 @@
 
 ## Topics
 
-* [Jenkins Issues]
-* [Persistant Storage Issues]
+* Jenkins Issues
+* Mounting Storage Issues
 
 
 * [API Reference](/d3/d3/blob/master/API.md)
