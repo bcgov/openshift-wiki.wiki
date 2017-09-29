@@ -8,3 +8,12 @@ Re-create glusterfs-cluster-app service and endpoint from yaml file with oc crea
 Yaml files for endpoint and service are at
 * https://github.com/BCDevOps/openshift-tools/blob/master/resources/glusterfs-cluster-app-endpoints.yml
 * https://github.com/BCDevOps/openshift-tools/blob/master/resources/glusterfs-cluster-app-service.yml
+
+Verify:
+
+* oc get endpoints
+* oc get svc
+
+Both should show a glusterfs-cluster-app entry. 
+
+
