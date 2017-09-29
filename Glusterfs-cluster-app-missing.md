@@ -1,0 +1,10 @@
+Issue:
+
+Container does not start. Events show errors binding to persistent storage. Glusterfs serice and endpoint do net exist.
+
+Solution:
+
+Re-create glusterfs-cluster-app service and endpoint from yaml file with oc create -f <yaml>
+Yaml files for endpoint and service are at
+* https://github.com/BCDevOps/openshift-tools/blob/master/resources/glusterfs-cluster-app-endpoints.yml
+* https://github.com/BCDevOps/openshift-tools/blob/master/resources/glusterfs-cluster-app-service.yml
