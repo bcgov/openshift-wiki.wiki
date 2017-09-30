@@ -4,9 +4,8 @@
 
 * Jenkins Issues
   * [Slave not starting](/agehlers/pathfinder/wiki/Jenkins-slave-not-starting)
+  * [Build times out](/agehlers/pathfinder/wiki/Jenkins-build-times-out)
+
 * Mounting Storage Issues
 
-
-* [API Reference](/d3/d3/blob/master/API.md)
-* [Release Notes](/d3/d3/blob/master/CHANGES.md)
 
