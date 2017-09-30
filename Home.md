@@ -3,7 +3,7 @@
 ## Topics
 
 * Jenkins Issues
-  * (pathfinder/wiki/Jenkins-slave-not-starting)
+  * [Slave not starting](/pathfinder/wiki/Jenkins-slave-not-starting)
 * Mounting Storage Issues
 
 
