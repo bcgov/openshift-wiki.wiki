@@ -1,4 +1,4 @@
-**D3** Pathfinder Issue Knowledge base
+**Pathfinder Issue Knowledge base**
 
 ## Topics
 
