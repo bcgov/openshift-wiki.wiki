@@ -18,7 +18,7 @@
   * [Best Practices](agehlers/pathfinder/wiki/Best-Practice-for-Jenkins-Pipelines)
   * [Pipeline stuck](agehlers/pathfinder/wiki/Openshift-Jenkins---Pipeline-build-stuck)
 * Mounting Storage Issues
-  * [Cannot mount pv, glisters endpoint/service gone](agehlers/pathfinder/wiki/Glusterfs-cluster-app-missing)
+  * [Cannot mount pv, glusterfs endpoint/service gone](agehlers/pathfinder/wiki/Glusterfs-cluster-app-missing)
 * New Project Setup
   * [Config new project](agehlers/pathfinder/wiki/New-project-setup)
 * Image Issues
