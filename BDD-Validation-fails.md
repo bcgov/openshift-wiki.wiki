@@ -10,7 +10,9 @@ Verification:
  
 Solution:
 
-If verification step works swith the BDD stage to run on master node.
+If verification step works 
+- switch the BDD stage to run on master node (see example below).
+- OR try increasing memory for maven node in Jenkins to 4Gi
 
 Example:
 
