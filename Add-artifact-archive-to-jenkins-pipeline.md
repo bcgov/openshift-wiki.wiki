@@ -11,6 +11,14 @@ Example:
 
   `archive (allowEmptyArchive: true, includes: 'report/*.html')`
 
+Even better wrap your archive in a try/catch block:
+
+`try {
+   <your stage steps>
+} finally {
+  archiveArtifacts allowEmptyArchive: true, artifacts: 'build/reports/**/*'
+}`
+
 
 Note: 
 
