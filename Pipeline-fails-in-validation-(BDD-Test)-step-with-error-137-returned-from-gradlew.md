@@ -14,7 +14,7 @@ Symptom/Error in JENKINS log:
 
 21:45:59.796 [ERROR] [org.gradle.internal.buildevents.BuildExceptionReporter] Execution failed for task ':phantomJsTest'.
 
-21:45:59.796 [ERROR] [org.gradle.internal.buildevents.BuildExceptionReporter] > Process 'Gradle Test Executor 2' ****finished with non-zero exit value 137
+21:45:59.796 [ERROR] [org.gradle.internal.buildevents.BuildExceptionReporter] > Process 'Gradle Test Executor 2' **finished with non-zero exit value 137**
 
 21:45:59.796 [ERROR] [org.gradle.internal.buildevents.BuildExceptionReporter] 
 
