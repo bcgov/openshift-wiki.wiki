@@ -8,11 +8,11 @@ To permit only specific users to promote set the submitter list (comma separated
 
 Example:
 
-`stage('deploy-test') {`
+`stage('deploy-test') {
 
-  `timeout(time: 10, unit: 'MINUTES') {`
+  timeout(time: 10, unit: 'MINUTES') {
 
-    `input message: "Deployment to test?", submitter: 'test'`
+    input message: "Deployment to test?", submitter: 'test'
 
-  `}`
-`}`
+  }
+}`
