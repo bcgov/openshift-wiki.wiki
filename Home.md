@@ -11,6 +11,7 @@
   * [Slave not starting](/agehlers/pathfinder/wiki/Jenkins-slave-not-starting)
   * [Build times out](/agehlers/pathfinder/wiki/Jenkins-build-times-out)
   * [Functional tests fail](/agehlers/pathfinder/wiki/BDD-Validation-fails)
+  * [Gradlew returns error 137](/agehlers/pathfinder/wiki/Pipeline-fails-in-validation-(BDD-Test)-step-with-error-137-returned-from-gradlew)
   * [Build timeout](/agehlers/pathfinder/wiki/Jenkins-build-times-out)
 * Jenkins Pipeline
   * [Add Input timeout](/agehlers/pathfinder/wiki/Jobs-waiting-for-input:--add-timeout-;-approver-list)
