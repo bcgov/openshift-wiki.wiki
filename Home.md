@@ -22,6 +22,6 @@
 * New Project Setup
   * [Config new project](/agehlers/pathfinder/wiki/New-project-setup)
 * Image Issues
-  * [Image pull problem](/agehlers/pathfinder/wiki/Best-Practice-for-Jenkins-Pipelines)
+  * [Image pull problem](/agehlers/pathfinder/wiki/Deployment-image-pull-problem)
 * GIT
   * [Git Flow](/agehlers/pathfinder/wiki/GIT-Flow)
