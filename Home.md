@@ -1,6 +1,8 @@
 **Pathfinder Issue Knowledge base**
 
 ## Topics
+* Apps Config/Setup
+  * [Multiversion Apps Setu Openshift]( "Project Presentation PDF")
 * BDD 
   * [Run a subset of tests](https://dzone.com/articles/gradle-goodness-running-single)
 * Openshift IP Subnet
