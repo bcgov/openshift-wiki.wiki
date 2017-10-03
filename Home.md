@@ -1,6 +1,8 @@
 **Pathfinder Issue Knowledge base**
 
 ## Topics
+* BDD 
+  * [Run a subset of tests](https://dzone.com/articles/gradle-goodness-running-single)
 * Openshift IP Subnet
   * [IP Subnet Range](/agehlers/pathfinder/wiki/Openshift-IP-Subnet)
 * Jenkins Image
