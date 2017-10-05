@@ -1,8 +1,10 @@
 **Pathfinder Issue Knowledge base**
 
 ## Topics
-* Apps Config/Setup
-  * [Multiversion Apps Setup Openshift]( https://github.com/agehlers/pathfinder/blob/master/kb-files/KB-AngularOnNginxbuildconfigurationforanewopenshiftapplication-multipleversionsupport-031017-1529-2.pdf)
+* Guides
+  * Apps Config/Setup
+    * [Multiversion Apps Setup Openshift](https://github.com/agehlers/pathfinder/blob/master/kb-files/KB-AngularOnNginxbuildconfigurationforanewopenshiftapplication-multipleversionsupport-031017-1529-2.pdf)
+   * [BCDevOps Guide](https://github.com/BCDevOps/BCDevOps-Guide)
 * BDD 
   * [Run a subset of tests](https://dzone.com/articles/gradle-goodness-running-single)
 * Openshift IP Subnet
