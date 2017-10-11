@@ -6,6 +6,9 @@
     * [Multiversion Apps Setup Openshift](https://github.com/agehlers/pathfinder/blob/master/kb-files/KB-AngularOnNginxbuildconfigurationforanewopenshiftapplication-multipleversionsupport-031017-1529-2.pdf)
   * DevOps
     * [BCDevOps Guide](https://github.com/BCDevOps/BCDevOps-Guide)
+* How-To's
+  * Persistent storage
+    * [Increase PVC claim size, ie persistent storage space]
 * BDD 
   * [Run a subset of tests](https://dzone.com/articles/gradle-goodness-running-single)
 * Openshift IP Subnet
