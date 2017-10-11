@@ -39,3 +39,6 @@ Configure Jenkins
 - Maven Kubernet node (cpu, memory)
 - Configure timeouts
 
+NOTE:
+
+https://github.com/BCDevOps/openshift-tools/tree/master/provisioning
