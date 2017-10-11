@@ -3,7 +3,7 @@
 ## Topics
 * Guides
   * Apps Config/Setup
-    * [Multiversion Apps Setup Openshift](https://github.com/agehlers/pathfinder/blob/master/kb-files/KB-AngularOnNginxbuildconfigurationforanewopenshiftapplication-multipleversionsupport-031017-1529-2.pdf)
+    * [Multiversion Apps Setup Openshift](/agehlers/pathfinder/blob/master/kb-files/KB-AngularOnNginxbuildconfigurationforanewopenshiftapplication-multipleversionsupport-031017-1529-2.pdf)
   * DevOps
     * [BCDevOps Guide](https://github.com/BCDevOps/BCDevOps-Guide)
 * How-To's
