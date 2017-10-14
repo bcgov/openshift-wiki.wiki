@@ -50,3 +50,8 @@ timeout(time:5, unit:'DAYS') {
 withEnv(["PATH+MAVEN=${tool 'm3'}/bin"]) {
     sh "mvn clean verify"
 }
+
+
+
+Resource:
+* https://reidweb.com/2017/02/01/what-ive-learnt-about-jenkins-pipelines/
