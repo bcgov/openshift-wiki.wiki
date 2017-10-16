@@ -17,6 +17,7 @@ First way:
 Second way:
 1.) Edit YAML file and set Image reference and trigger
 
+----------------------------------------------------------
 
 Issue:
 Use Jenkins image with OAUTH
@@ -29,7 +30,7 @@ Deleted the jenkins from the config and re-create using the cmd below (Step 2)
 
 Step 2:
 
-oc process -f https://raw.githubusercontent.com/BCDevOps/openshift-tools/master/provisioning/pipeline/resources/pipeline-build.json -v NAME=devex-pipeline -v p SOURCE_REPOSITORY_URL=https://github.com/agehlers/devex.git -p SOURCE_REPOSITORY_REF=develop | oc create -n agehlers-sandbox  -f -
+oc process -f https://raw.githubusercontent.com/BCDevOps/openshift-tools/master/provisioning/pipeline/resources/pipeline-build.json -v -p NAME=devex -p SOURCE_REPOSITORY_URL=https://github.com/agehlers/devex.git -p SOURCE_REPOSITORY_REF=develop | oc create -n agehlers-sandbox  -f -
 
 >> This should cause a jenkins deployment (DC, svc, route, PVC, etc.) to be spun up, and the service name would be `jenkins`.
 
