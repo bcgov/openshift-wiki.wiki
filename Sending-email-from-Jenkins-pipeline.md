@@ -6,7 +6,9 @@ Solution:
 
 1.) 
 
-Configure email server in JENKINS - Manage Jenkins - Configure System - Email Notification: Set server to apps.smtp.gov.bc.ca
+Configure email server in JENKINS - Manage Jenkins - Configure System - Email Notification: Set SMTP server to apps.smtp.gov.bc.ca
+
+Note: You can send a test email from this page to verify server setting.
 
 2.)
 
