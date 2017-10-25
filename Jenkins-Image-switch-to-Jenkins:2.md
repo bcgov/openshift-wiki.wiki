@@ -26,19 +26,34 @@ Solution:
 
 Step 1:
 
-Deleted the jenkins from the config and re-create using the cmd below (Step 2)
+Deleted ALL the jenkins objects from the config 
+- Route
+- service
+- endpoint
+- replication controllers
+- pvc
+- role binding
+- service account
+- ...
+Via commandline (oc) yopu can delete most of the objects:
+ oc describe dc jenkins-pipeline-svc|more      (look for the label with template=)
+ oc delete all -l template=<label-id-for-jenkins> -n <namespace>
+Go to UI and verify all jenkins objects are gone. Remove whats left behind.
 
 Step 2:
 
-oc process -f https://raw.githubusercontent.com/BCDevOps/openshift-tools/master/provisioning/pipeline/resources/pipeline-build.json -v -p NAME=devex -p SOURCE_REPOSITORY_URL=https://github.com/agehlers/devex.git -p SOURCE_REPOSITORY_REF=develop | oc create -n agehlers-sandbox  -f -
-
->> This should cause a jenkins deployment (DC, svc, route, PVC, etc.) to be spun up, and the service name would be `jenkins`.
+Add to project
+Select Continuous Integration & Deployment
+Select BC Gov Pathfinder Jenkins (Persistent)
 
 Step 3:
 
 Configure Jenkins 
-- Maven Kubernet node (cpu, memory)
+- Maven Kubernet node (cpu, memory, namespace)
 - Configure timeouts
+
+
+
 
 NOTE:
 
