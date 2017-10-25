@@ -28,6 +28,7 @@
 * Jenkins Pipeline
   * [Add Input timeout](/agehlers/pathfinder/wiki/Jobs-waiting-for-input:--add-timeout-;-approver-list)
   * [Add artifact archive](/agehlers/pathfinder/wiki/Add-artifact-archive-to-jenkins-pipeline)
+  * [Add Email notification to jenkins pipeline](/agehlers/pathfinder/wiki/Sending-email-from-Jenkins-pipeline)
   * [Best Practices](/agehlers/pathfinder/wiki/Best-Practice-for-Jenkins-Pipelines)
   * [Pipeline stuck](/agehlers/pathfinder/wiki/Openshift-Jenkins---Pipeline-build-stuck)
 * Mounting Storage Issues
