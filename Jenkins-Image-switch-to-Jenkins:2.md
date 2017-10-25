@@ -36,7 +36,7 @@ Deleted ALL the jenkins objects from the config
 - service account
 - ...
 
-Via commandline (oc) yopu can delete most of the objects:
+Via commandline (oc) you can delete most of the objects:
  oc describe dc jenkins-pipeline-svc|more      (look for the label with template=)
  oc delete all -l template=<label-id-for-jenkins> -n <namespace>
 Go to UI and verify all jenkins objects are gone. Remove whats left behind.
