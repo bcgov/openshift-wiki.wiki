@@ -53,8 +53,10 @@ Select BC Gov Pathfinder Jenkins (Persistent)
 Step 3:
 
 Configure Jenkins 
-- Maven Kubernet node (cpu, memory, namespace)
-- Configure timeouts
+- Add env variable JAVA_OPTS value -XX:MaxMetaspaceSize=512m  to jenkins config
+- In jenkins
+    - Maven Kubernet node (cpu, memory, namespace)
+    - Configure timeouts
 
 
 
