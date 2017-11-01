@@ -18,7 +18,7 @@ run the BDD test locally `gradlew --stacktrace --debug phantomJsTest`
  
 Solution:
 
-Download jquery.min.js form the url and store at load. Refer to the local copy.
+Download jquery.min.js from the url and store at load. Refer to the local copy.
 
 - <script src="{% static 'gwells/js/jquery.min.js' %}"></script>
 - <script src="{% static 'gwells/js/bootstrap.min.js' %}"></script>
