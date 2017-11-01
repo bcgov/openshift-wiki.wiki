@@ -4,7 +4,7 @@ BDD validation process fails with "Bootstrap's JavaScript requires jQuery"
 
 The related code is:
 
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>    
 
 <script src="{% static 'gwells/js/bootstrap.min.js' %}"></script>
 
