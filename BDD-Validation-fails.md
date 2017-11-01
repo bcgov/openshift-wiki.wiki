@@ -3,6 +3,7 @@ Issue:
 BDD validation process fails with "Bootstrap's JavaScript requires jQuery" 
 The related code is:  
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>  
+
 <script src="{% static 'gwells/js/bootstrap.min.js' %}"></script>  
 
 bootstrap.min.js has dependency on jquery.min.js. But there is a racing condition that the load of jquery.min.js is not completed before phantomJs starts to process bootstrap.min.js.
@@ -17,4 +18,5 @@ Solution:
 
 Download jquery.min.js form the url and store at load. Refer to the local copy.  
 <script src="{% static 'gwells/js/jquery.min.js' %}"></script>  
+
 <script src="{% static 'gwells/js/bootstrap.min.js' %}"></script>  
