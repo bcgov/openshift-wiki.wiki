@@ -8,6 +8,8 @@
     * [Multiversion Apps Setup Openshift](/agehlers/pathfinder/blob/master/kb-files/KB-AngularOnNginxbuildconfigurationforanewopenshiftapplication-multipleversionsupport-031017-1529-2.pdf)
   * DevOps
     * [BCDevOps Guide](https://github.com/BCDevOps/BCDevOps-Guide)
+  * Pathfinder/GitHub/Openshift Resources
+    * [Pathfinder Resources](https://www.pathfinder.gov.bc.ca/)
 * How-To's
   * Persistent storage
     * [Increase PVC claim size, ie persistent storage space] (https://github.com/agehlers/pathfinder/wiki/Increase-PVC-claim-size-persistent-storage-space)
