@@ -34,7 +34,7 @@ Deleted ALL the jenkins objects from the config
 - pvc
 - role binding
 - service account
-- ...
+(Note: Leave the secrets as is)
 
 Via commandline (oc) you can delete most of the objects:
 
