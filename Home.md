@@ -27,6 +27,7 @@
   * [Gradlew returns error 137](/agehlers/pathfinder/wiki/Pipeline-fails-in-validation-(BDD-Test)-step-with-error-137-returned-from-gradlew)
   * [Build timeout](/agehlers/pathfinder/wiki/Jenkins-build-times-out)
 * Jenkins Pipeline
+  * [Add SonarQube] (/agehlers/pathfinder/wiki/SonarQube)
   * [Add Input timeout](/agehlers/pathfinder/wiki/Jobs-waiting-for-input:--add-timeout-;-approver-list)
   * [Add artifact archive](/agehlers/pathfinder/wiki/Add-artifact-archive-to-jenkins-pipeline)
   * [Add Email notification to jenkins pipeline](/agehlers/pathfinder/wiki/Sending-email-from-Jenkins-pipeline)
