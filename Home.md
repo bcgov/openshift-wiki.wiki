@@ -26,7 +26,7 @@
   * [Functional tests fail](/agehlers/pathfinder/wiki/BDD-Validation-fails)
   * [Gradlew returns error 137](/agehlers/pathfinder/wiki/Pipeline-fails-in-validation-(BDD-Test)-step-with-error-137-returned-from-gradlew)
   * [Build timeout](/agehlers/pathfinder/wiki/Jenkins-build-times-out)
-  * [504 Proxy Timeout](agehlers/pathfinder/wiki/Proxy-504-error-for-longer-running-http-requests)
+  * [504 Proxy Timeout](/agehlers/pathfinder/wiki/Proxy-504-error-for-longer-running-http-requests)
 * Jenkins Pipeline
   * [Add SonarQube](/agehlers/pathfinder/wiki/SonarQube)
   * [Add Input timeout](/agehlers/pathfinder/wiki/Jobs-waiting-for-input:--add-timeout-;-approver-list)
