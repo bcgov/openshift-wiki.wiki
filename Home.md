@@ -1,11 +1,9 @@
-**Pathfinder Issue Knowledge base**
+**OpenShift/Pathfinder Issue Knowledge base**
 
 ## Topics
-* Who's who
-  * [Github-project map](https://github.com/agehlers/pathfinder/wiki/Map-Github-users-to-projects-roles-in-projects)
 * Guides
   * Apps Config/Setup
-    * [Multiversion Apps Setup Openshift](/agehlers/pathfinder/blob/master/kb-files/KB-AngularOnNginxbuildconfigurationforanewopenshiftapplication-multipleversionsupport-031017-1529-2.pdf)
+    * [Multiversion Apps Setup Openshift](/BCDevOps/openshift-wiki/blob/master/kb-files/KB-AngularOnNginxbuildconfigurationforanewopenshiftapplication-multipleversionsupport-031017-1529-2.pdf)
   * DevOps
     * [BCDevOps Guide](https://github.com/BCDevOps/BCDevOps-Guide)
   * Pathfinder/GitHub/Openshift Resources
