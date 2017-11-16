@@ -7,7 +7,7 @@ Solution:
 
 Add line to Jenkinsfile:
 
-            openshiftVerifyDeployment depCfg: '<dev-deploy-config>', namespace: '<dev-namespace>', replicaCount: 1, verbose: 'false', verifyReplicaCount: 'false'
+            openshiftVerifyDeployment depCfg: '[dev-deploy-config]', namespace: '[dev-namespace]', replicaCount: 1, verbose: 'false', verifyReplicaCount: 'false'
 
 Example:
 
@@ -15,7 +15,7 @@ Example:
 
 Grant access for Jenkins to dev env:
 
-oc policy add-role-to-user view -z system:serviceaccount:<tools-namespace>:jenkins -n <dev-namespace>
+oc policy add-role-to-user view -z system:serviceaccount:[tools-namespace]:jenkins -n [dev-namespace]
 
 Example:
 
