@@ -12,3 +12,6 @@ Solution:
 
 
 OpenShift servers are in VLAN 138 in Kamloops
+
+Private Network IP Range:
+* 172.51.0.0/16
