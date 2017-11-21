@@ -58,11 +58,11 @@ Configure Jenkins
 - Add env variable JAVA_OPTS value -XX:MaxMetaspaceSize=512m  to jenkins config
 - In jenkins
     - Maven Kubernet node (cpu, memory, namespace)
+       - Environment Vars (EnvVars) : OPENSHIFT_JENKINS_JVM_ARCH = x86_64
+       - Requested Mem 1Gi; Limited Mem 4Gi
     - Configure timeouts
-
-
-
-
+      Build Verification 180 (was 60)
+    - Re-apply other changes you might have done (like extra env vars, etc)
 NOTE:
 
 https://github.com/BCDevOps/openshift-tools/tree/master/provisioning
