@@ -40,6 +40,8 @@ Via commandline (oc) you can delete most of the objects:
 
 ` oc describe dc jenkins-pipeline-svc|more      (look for the label with template=)`
 
+`oc get all -l template=<label-id-for-jenkins> -n <namespace>`
+
 `oc delete all -l template=<label-id-for-jenkins> -n <namespace>`
 
 Go to UI and verify all jenkins objects are gone. Remove whats left behind.
