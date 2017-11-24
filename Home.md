@@ -8,7 +8,8 @@
     * [BCDevOps Guide](https://github.com/BCDevOps/BCDevOps-Guide)
   * Pathfinder/GitHub/Openshift Resources
     * [Pathfinder Resources](https://www.pathfinder.gov.bc.ca/)
-  * [Jenkins Pipeline Examples] (https://jenkins.io/doc/pipeline/examples/)
+  * Jenkins Pipeline Examples 
+    * (https://jenkins.io/doc/pipeline/examples/)
 * How-To's
   * Persistent storage
     * [Increase PVC claim size, ie persistent storage space] (https://github.com/agehlers/pathfinder/wiki/Increase-PVC-claim-size-persistent-storage-space)
