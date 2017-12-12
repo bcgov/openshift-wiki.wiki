@@ -24,6 +24,13 @@ FATAL:  the database system is starting up
 ~~~ 
 
 ## Solution:
-
+1. 
 Increase the max_wal_size postgresql setting (max_wal_size = 2GB)
+(see https://www.postgresql.org/docs/9.5/static/wal-configuration.html)
+
+2. 
+Corrupted psqldata.
+Connect to postgresql pod and rename userrdata folder.
+Postgres will create a new userdata folder on startup.
+Restore data from backup.
 
