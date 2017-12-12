@@ -7,7 +7,7 @@ HINT:  This has been seen to occur with buggy kernels; consider updating your sy
 ~~~
 Once this error occurs postgresql does not start up.
 
-Troubleshooting Steps:
+## Troubleshooting Steps:
 
 Connect to postgresql pod.
 
@@ -23,7 +23,7 @@ STATEMENT:  ...
 FATAL:  the database system is starting up
 ~~~ 
 
-Solution:
+## Solution:
 
 Increase the max_wal_size postgresql setting (max_wal_size = 2GB)
 
