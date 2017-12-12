@@ -29,6 +29,7 @@ Increase the max_wal_size postgresql setting (max_wal_size = 2GB)
 More info on postgres config settings:
 * https://www.postgresql.org/docs/9.5/static/wal-configuration.html
 * https://www.postgresql.org/docs/9.5/static/runtime-config.html
+* https://www.postgresql.org/docs/9.5/static/libpq-envars.html
 
 2. 
 Dealing with the corrupted psqldata.
