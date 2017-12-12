@@ -8,7 +8,9 @@ HINT:  This has been seen to occur with buggy kernels; consider updating your sy
 Once this error occurs postgresql does not start up.
 
 Troubleshooting Steps:
+
 Connect to postgresql pod.
+
 In the /var/lib/pgsql/data/userdata_broken/pg_log/postgresql*.log the lines similar to the ones below are recorded:
 ~~~
 WARNING:  corrupted statistics file "pg_stat_tmp/global.stat"
@@ -19,9 +21,9 @@ HINT:  This has been seen to occur with buggy kernels; consider updating your sy
 STATEMENT:  ...
 
 FATAL:  the database system is starting up
-
 ~~~ 
 
 Solution:
+
 Increase the max_wal_size postgresql setting (max_wal_size = 2GB)
 
