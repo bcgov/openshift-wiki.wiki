@@ -1,4 +1,4 @@
-Issue:
+**Issue:**
 
 BDD validation process fails with "Bootstrap's JavaScript requires jQuery"
 
@@ -22,3 +22,5 @@ Download jquery.min.js from the url and store at load. Refer to the local copy.
 
 - <script src="{% static 'gwells/js/jquery.min.js' %}"></script>
 - <script src="{% static 'gwells/js/bootstrap.min.js' %}"></script>
+
+As a general guideline: Keep all your javascript files local.
