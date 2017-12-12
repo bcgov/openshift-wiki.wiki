@@ -9,7 +9,7 @@ Once this error occurs postgresql does not start up.
 
 ## Troubleshooting Steps:
 
-Connect to postgresql pod.
+Connect to postgresql pod (oc debug <pod>).
 
 In the /var/lib/pgsql/data/userdata_broken/pg_log/postgresql*.log the lines similar to the ones below are recorded:
 ~~~
@@ -33,7 +33,7 @@ More info in postgres config:
 2. 
 Dealing with the corrupted psqldata.
 
-Connect to postgresql pod and rename userrdata folder.
+Connect to postgresql pod (oc debug <pod>) and rename userrdata folder.
 Postgres will create a new userdata folder on startup.
 Restore data from backup.
 
