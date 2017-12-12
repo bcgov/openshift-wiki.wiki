@@ -17,6 +17,8 @@
   * [Run a subset of tests](https://dzone.com/articles/gradle-goodness-running-single)
 * Openshift IP Subnet
   * [IP Subnet Range](/agehlers/pathfinder/wiki/Openshift-IP-Subnet)
+* Postgresql
+  * [ERROR: Unexpected data beyond EOF](https://github.com/BCDevOps/openshift-wiki/wiki/Postgresql---unexpected-data-beyond-EOF-in-block)
 * Jenkins Image
   * [Switch to new image](/agehlers/pathfinder/wiki/Jenkins-Image-switch-to-Jenkins:2)
 * Jenkins Issues
