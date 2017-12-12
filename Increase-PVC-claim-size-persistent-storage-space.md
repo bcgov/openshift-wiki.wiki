@@ -9,7 +9,7 @@ Basic steps:
 - verify
 
 
-See
+See write-up by Kuan at
 
 https://github.com/bcgov/gwells/wiki/Increase-PostgreSQL-Database-storage
 
