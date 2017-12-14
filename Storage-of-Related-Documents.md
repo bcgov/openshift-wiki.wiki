@@ -13,5 +13,4 @@ In the GWELLS world, we envision buckets of documents, one for public-releasable
 
 [High-Level](https://gist.github.com/garywong-bc/50b626be7ac3cd0b55ed2ca0ced9dedd.js)
 
-
 See [Conceptual Requirements](https://spc-env.gov.bc.ca/WISP/GWELLS%20Project%20Documents/03_Analysis/Document%20Management%20Requirements/Conceptual%20Requirements.docx) for more details.
