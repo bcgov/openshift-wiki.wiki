@@ -1,7 +1,16 @@
-GWELLS has, and will continue to, accept related documentation with well construction, alteration, decommission reports.  They are PDF's, JPG's, etc and are currently stored on 
+GWELLS has, and will continue to, accept related documentation with well construction, alteration, decommission reports.  They are PDF's, JPG's, etc and are currently stored on the LANShare:
+<to enter Lanshare drive mapping).
 
-From April 2016 to Jan 2017
-150,000 hits on report 1 (over that period)
+The filenames are currently of the form "WTN 69913_Well Construction.pdf" or "WTN 69953_Well Alteration.pdf" (i.e. WTN 'space' Well-Tag-Number 'underscore' type-of-document.file-type), and organized within subfolders:
+* 010000
+* 020000
+* 030000
+* ...
+
+There are approximately (<enter thousands of documents) historical documents and although there is no public access to them, there has historically been 15,000 webpage views of "Report 1"-type reports. 
+
+In the GWELLS world, we envision buckets of documents, one for public-releasable and the other for not-yet-public-releaseable.  Once staff had approved a document for release, that document would be moved to the other bucket.
 
 
 
+See [Conceptual Requirements](https://spc-env.gov.bc.ca/WISP/GWELLS%20Project%20Documents/03_Analysis/Document%20Management%20Requirements/Conceptual%20Requirements.docx) for more details.
