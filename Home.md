@@ -13,6 +13,8 @@
 * How-To's
   * Persistent storage
     * [Increase PVC claim size, ie persistent storage space] (https://github.com/agehlers/pathfinder/wiki/Increase-PVC-claim-size-persistent-storage-space)
+  * Pod to Pod communication through OpenShift internal DNS
+
 * BDD
   * [Run a subset of tests](https://dzone.com/articles/gradle-goodness-running-single)
 * Openshift IP Subnet
