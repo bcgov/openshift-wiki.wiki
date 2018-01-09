@@ -6,8 +6,8 @@ Author: Leo Lou (DataBC)
 In PRODUCTION, here are APIs already published https://catalogue.data.gov.bc.ca/dataset?tags=API
 
 ## Service overview
-https://github.com/bcgov/gwa/wiki/Developer-Guide
-https://catalogue.data.gov.bc.ca/dataset/api-gateway-administration
+* https://github.com/bcgov/gwa/wiki/Developer-Guide
+* https://catalogue.data.gov.bc.ca/dataset/api-gateway-administration
 
 ## OpenAPI specs 
 Published https://github.com/bcgov/api-specs
