@@ -15,8 +15,8 @@
     * [Increase PVC claim size, ie persistent storage space] (https://github.com/agehlers/pathfinder/wiki/Increase-PVC-claim-size-persistent-storage-space)
   * Pod to Pod communication through OpenShift internal DNS
     * https://github.com/BCDevOps/openshift-wiki/wiki/Pod-to-Pod-communication-through-OpenShift-internal-DNS 
-* Kong API
-  * https://github.com/BCDevOps/openshift-wiki/wiki/Kong-API-Proxy
+* API Management Service (Kong API Proxy)
+  * https://github.com/BCDevOps/openshift-wiki/wiki/API-Management-Service-(Kong-API-Proxy)
 * BDD
   * [Run a subset of tests](https://dzone.com/articles/gradle-goodness-running-single)
 * Openshift IP Subnet
