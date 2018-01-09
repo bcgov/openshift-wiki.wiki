@@ -24,7 +24,7 @@ Deployment
 - Deployment strategy "ROLLING" -> file 
 
 Access
-Single POD: block or file 
-Multiple PODs: file
+* Single POD: block or file 
+* Multiple PODs: file
 
 
