@@ -1,8 +1,8 @@
 # Container Native Storage 
 
 ## Types:
-gluster-block
-gluster-file
+• gluster-block
+• gluster-file
 
 ## Usage:
 Block storage
