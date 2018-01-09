@@ -16,7 +16,7 @@ Block storage
 - production data
 
 Quotas:
-- 200GB (in tital for dev, test, pord, tools)
+- 200GB (in total for dev, test, pord, tools)
 
 Deployment 
 - Deployment strategy "RECREATE" > block or file
