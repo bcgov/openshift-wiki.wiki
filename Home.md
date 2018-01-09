@@ -26,6 +26,7 @@
 * Jenkins Image
   * [Switch to new image](/agehlers/pathfinder/wiki/Jenkins-Image-switch-to-Jenkins:2)
 * Jenkins Issues
+  * [Login Error: Unexpected Condition] (https://github.com/BCDevOps/openshift-wiki/wiki/Jenkins-Logon-Error:-The-authorization-server-encountered-an-unexpected-condition-that-prevented-it-from-fulfilling-the-request)
   * [Slave not starting](/agehlers/pathfinder/wiki/Jenkins-slave-not-starting)
   * [Slave cannot communicate with Server](/agehlers/pathfinder/wiki/Jenkins-slave-cannot-communicate-with-server)
   * [Build times out](/agehlers/pathfinder/wiki/Jenkins-build-times-out)
