@@ -16,7 +16,7 @@
   * Pod to Pod communication through OpenShift internal DNS
     * https://github.com/BCDevOps/openshift-wiki/wiki/Pod-to-Pod-communication-through-OpenShift-internal-DNS 
 * Kong API
-
+  * https://github.com/BCDevOps/openshift-wiki/wiki/Kong-API-Proxy
 * BDD
   * [Run a subset of tests](https://dzone.com/articles/gradle-goodness-running-single)
 * Openshift IP Subnet
