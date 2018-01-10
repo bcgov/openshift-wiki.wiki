@@ -1,4 +1,5 @@
 # Container Native Storage 
+Documentation: 
 https://access.redhat.com/documentation/en-us/red_hat_gluster_storage/3.3/html/container-native_storage_for_openshift_container_platform/
 
 ## Container Native Storage (CNS) vs Container Ready Storage (CRS)
@@ -29,7 +30,14 @@ When to use FILE storage?
 
 - If the data stored on PV is production data
 
-How to convert an existing CSR PVC to CNS PVC ? 
+How to convert an existing CSR PVC to CNS PVC manually? 
+* Create a CNS PVC
+* Add CNS PVC to deployment (can be done via GUI, not this will trigger a re-deploy) 
+* OC RSH to POD with both PV types (CSR and CNS)
+* Copy data (use cp or tar, don't forget the -p option to preserve dates, ownership, etc) 
+* Change the deploy-config (edit yaml) to connect to CNS PV only
+* Verify 
+* Delete CRS PVC
 
 What are the quotas for CNS PV?
 Gluster-File: 10pv and 200Gi
