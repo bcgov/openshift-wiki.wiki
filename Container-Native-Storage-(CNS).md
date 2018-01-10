@@ -67,7 +67,7 @@ parameters:
 ### How to convert an existing Traditional Gluster PVC to CNS PVC manually? 
 * Dynamically create a CNS PVC
 * Add CNS PVC to deployment (can be done via GUI, not this will trigger a re-deploy) 
-* OC RSH to POD with both PV types (CSR and CNS)
+* OC RSH to POD with both PV types (CSR and Traditional Gluster)
 * Copy data (use cp or tar, don't forget the -p option to preserve dates, ownership, etc) 
 * Change the deploy-config (edit yaml) to connect to CNS PV only
 * Verify 
