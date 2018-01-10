@@ -17,18 +17,17 @@ https://access.redhat.com/documentation/en-us/red_hat_gluster_storage/3.3/html/c
 
 ### FAQ
 When to use BLOCK storage?
-- Access is RWO
-- for meetrics, logging, jenkins data
-- non-critical, non-production data
-- Deployment strategy "RECREATE"
-- Single POD
+* Access is RWO
+* for meetrics, logging, jenkins data
+* non-critical, non-production data
+* Deployment strategy "RECREATE"
+* Single POD
 
 When to use FILE storage?
-- Access RWX is required
-- Any deployment strategy
-- POD scales to >1 
-
-- If the data stored on PV is production data
+* Access RWX is required
+* Any deployment strategy
+* POD scales to >1 
+* If the data stored on PV is production data
 
 How to convert an existing CSR PVC to CNS PVC manually? 
 * Create a CNS PVC
@@ -40,5 +39,5 @@ How to convert an existing CSR PVC to CNS PVC manually?
 * Delete CRS PVC
 
 What are the quotas for CNS PV?
-Gluster-File: 10pv and 200Gi
-Gluster-Block: 5pv and 200Gi
+* Gluster-File: 10pv and 200Gi
+* Gluster-Block: 5pv and 200Gi
