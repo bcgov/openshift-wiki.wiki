@@ -7,7 +7,7 @@ https://access.redhat.com/documentation/en-us/red_hat_gluster_storage/3.3/html/c
 * Container-Ready Storage (CRS) is deployed as a stand-alone Red Hat Gluster Storage cluster outside of OpenShift. CRS also provides the same type of dynamic provisioning.
 * Traditional Gluster which also runs as a stand-alone cluster outside OpenShift does not provide any dynamic provisioning. This is what is currently backing existing Persistent Volumes in OpenShift. 
 * CNS and CRS support two storage types
-  * BLOCK  (gluster-block): 
+  * BLOCK  (gluster-block) 
   * FILE (gluster-file)
 * Traditional Gluster supports FILE storage only
 
