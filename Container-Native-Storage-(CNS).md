@@ -1,6 +1,12 @@
-# Container Native Storage 
+# Container Native Storage
 Documentation: 
 https://access.redhat.com/documentation/en-us/red_hat_gluster_storage/3.3/html/container-native_storage_for_openshift_container_platform/
+
+## What is CNS?
+CNS is realized by containerizing GlusterFS in a Docker container. This is deployed on a running OpenShift or Kubernetes cluster using native container orchestration provided by the platform. To provide integration with the storage provisioning framework an additional management component is added to GlusterFS called heketi. It serves as an API and CLI front-end for storage lifecyle operations. In addition it supports multiple deployment scenarios. Heketi runs containerized along side the GlusterFS pods on OpenShift or Kubernetes cluster.
+* OpenShift <==> Heketi <==> Gluster
+* CNS: Provides dynamic persistent storage for OpenShift with Gluster in a hyper-converged fashion
+* Heketi: The high-level service interface to gluster to manage the lifecycle of volumes in one or more Gluster clusters.
 
 ## Container Native Storage (CNS) vs Container Ready Storage (CRS) vs Gluster (RHGS)
 * Container-Native Storage (CNS) runs gluster in a containerized form inside the OpenShift gluster. If provides dynamic provisioning capabilities which enable end-users to create their own Persistent Volumes backed by Gluster volumes. This is done without having to pre-create the volumes or have any knowledge of Gluster. The volume will be created as requested when the claim request comes in, and the volume will be sized exactly as requested.
