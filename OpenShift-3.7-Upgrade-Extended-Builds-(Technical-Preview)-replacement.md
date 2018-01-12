@@ -9,4 +9,6 @@
 ### References
 * https://github.com/openshift/origin/pull/16811/files
 * https://docs.openshift.com/container-platform/3.7/dev_guide/builds/advanced_build_operations.html#dev-guide-chaining-builds
+* https://blog.openshift.com/chaining-builds/
+
 
