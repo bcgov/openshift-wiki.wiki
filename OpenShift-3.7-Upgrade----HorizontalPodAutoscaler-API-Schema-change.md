@@ -1,4 +1,12 @@
+# OpenShift 3.7 the API Schema change
 
+What changed:
+* apiVersion :  was "apiVersion": "extensions/v1beta1" ; now is "apiVersion": "autoscaling/v1"
+* spec.scaleTargetRef:  was "scaleRef"; now is "scaleTargetRef"
+
+## Deploy Config prior to 3.7
+
+```
 {
   "kind": "HorizontalPodAutoscaler",
   "apiVersion": "extensions/v1beta1",
@@ -19,8 +27,11 @@
     "maxReplicas": 6
   }
 }
+```
 
+## Deploy Config for 3.7+
 
+```
 {
   "kind": "HorizontalPodAutoscaler",
   "apiVersion": "autoscaling/v1",
@@ -39,4 +50,4 @@
     "maxReplicas": 6
   }
 }
- 
+```
