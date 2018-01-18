@@ -19,4 +19,10 @@ oc policy add-role-to-user view -z system:serviceaccount:[tools-namespace]:jenki
 
 Example:
 
-oc policy add-role-to-user view -z system:serviceaccount:devex-platform-tools:jenkins -n devex-platform-dev
+oc policy add-role-to-user view -z system:serviceaccount:devex-platform-tools:jenkins -n devex-platform-dev 
+
+Note:  
+
+openshiftVerifyDeployment doesn't really work well with Rolling deployment strategy when verify the replica count.
+This is because rolling always has pod running, it only shutdown the old pods when new ones available. openshiftVerifyDeployment returns immediately for rolling deployment. It does work well for recreate strategy.
+
