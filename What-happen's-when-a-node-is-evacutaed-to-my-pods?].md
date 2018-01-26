@@ -12,3 +12,5 @@ Only pods backed by a replication controller can be evacuated; the replication c
 
 Found the following on the OpenShift origin github page:
 https://github.com/openshift/origin/issues/8424
+Note: This article is a year old.
+
