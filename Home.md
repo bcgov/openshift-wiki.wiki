@@ -11,7 +11,7 @@
   * Jenkins Pipeline Examples 
     * https://jenkins.io/doc/pipeline/examples/
 * Node Evacuation Process
-   * [What happen's when a node is evacutaed to my pods?]
+   * [What happen's when a node is evacuated to my pods?](https://github.com/BCDevOps/openshift-wiki/wiki/What-happen's-when-a-node-is-evacutaed-to-my-pods%3F%5D)
 * How-To's
   * Persistent storage
     * [Increase PVC claim size, ie persistent storage space] (https://github.com/agehlers/pathfinder/wiki/Increase-PVC-claim-size-persistent-storage-space)
