@@ -15,3 +15,8 @@ Found the following on the OpenShift origin github page:
 https://github.com/openshift/origin/issues/8424
 Note: This article is a year old.
 
+Questions:
+Is the sequence of events when evacuating a pod from a node the same as executing "oc delete pod <pod>" ?
+
+
+ 
