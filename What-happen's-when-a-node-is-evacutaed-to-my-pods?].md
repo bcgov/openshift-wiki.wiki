@@ -10,3 +10,5 @@ Evacuating pods allows you to migrate all or selected pods from a given node or 
 
 Only pods backed by a replication controller can be evacuated; the replication controllers create new pods on other nodes and remove the existing pods from the specified node(s). Bare pods, meaning those not backed by a replication controller, are unaffected by default.
 
+Found the following on the OpenShift origin github page:
+https://github.com/openshift/origin/issues/8424
