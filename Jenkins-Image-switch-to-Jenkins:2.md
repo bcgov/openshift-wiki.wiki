@@ -1,8 +1,3 @@
-Issue: 
-
-New Jenkins Image to use
-
-
 Issue:
 Use Jenkins image with OAUTH
 
