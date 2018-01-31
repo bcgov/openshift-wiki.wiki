@@ -2,22 +2,6 @@ Issue:
 
 New Jenkins Image to use
 
-Solution:
-
-Jenkins 2 (== Jenkins 2.46)
-
-Steps:
-
-Two ways to do it.
-
-First way:
-1. Update Jenkins image in GUI to jenkins:2
-2. Update YAML: remove image reference (set to '')
-
-Second way:
-1.) Edit YAML file and set Image reference and trigger
-
-----------------------------------------------------------
 
 Issue:
 Use Jenkins image with OAUTH
@@ -61,7 +45,6 @@ Configure Jenkins
        - Environment Vars (EnvVars) : OPENSHIFT_JENKINS_JVM_ARCH = x86_64
        - Requested Mem 1Gi; Limited Mem 4Gi
        - Request CPU: 300m; Limit CPU: 500m
-    - Update Jenkins url to be the Jenkins route url
     - Configure timeouts
       Build Verification 180 (was 60)
     - Re-apply other changes you might have done (like extra env vars, etc)
