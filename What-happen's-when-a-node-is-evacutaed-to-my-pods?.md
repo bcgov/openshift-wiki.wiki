@@ -15,8 +15,11 @@ Found the following on the OpenShift origin github page:
 https://github.com/openshift/origin/issues/8424
 Note: This article is a year old.
 
-Questions:
-Is the sequence of events when evacuating a pod from a node the same as executing "oc delete pod <pod>" ?
+## Deleting a POD
 
+''' 
+oc delete pod 
+'''
+when OpenShift deletes a pod, it sends the pod a Linux TERM signal, often abbreviated as SIGTERM. The SIGTERM acts as a notification to the process that it needs to finish what it is doing and then exit. One caveat is that the application needs code to catch the signal and perform any handling code to appropriate action. If the container does not exit within a given grace-period then OpenShift will send a Linux Kill signal (SIGKILL) which will immediately terminate the application.
 
  
