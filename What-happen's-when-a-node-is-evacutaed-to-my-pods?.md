@@ -1,5 +1,8 @@
 ### Node Evacuation Process
 
+Reference:
+https://github.com/BCDevOps/openshift-wiki/wiki/Effect-on-Pods-with-Standard-Maintenance---Evacuate-Drain-Procedure
+
 RedHat Documentation:
 https://docs.openshift.com/container-platform/3.6/admin_guide/manage_nodes.html#evacuating-pods-on-nodes
 
