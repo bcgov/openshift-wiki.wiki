@@ -31,5 +31,5 @@ Although catching basic Linux signals such as SIGTERM is a best practice, many a
 * PreStop - Execute a handler before the container is terminated. This event is blocking, meaning that is must finish before the pod is terminated.
 * PostStart - Execute a handler immediately after the container is started.
   
-TIP
+TIP:
 Container Lifecycle Hooks can be leveraged in conjunction with pod grace periods. If PreStop hooks are used they will take precedence over the pod deletion. In fact the SIGTERM will not be sent to the container until the PreStop hook finishes executing.
