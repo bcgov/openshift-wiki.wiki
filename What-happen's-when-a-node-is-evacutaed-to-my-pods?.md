@@ -17,9 +17,9 @@ Note: This article is a year old.
 
 ## Deleting a POD
 
-''' 
+``` 
 oc delete pod 
-'''
+```
 when OpenShift deletes a pod, it sends the pod a Linux TERM signal, often abbreviated as SIGTERM. The SIGTERM acts as a notification to the process that it needs to finish what it is doing and then exit. One caveat is that the application needs code to catch the signal and perform any handling code to appropriate action. If the container does not exit within a given grace-period then OpenShift will send a Linux Kill signal (SIGKILL) which will immediately terminate the application.
 
  
