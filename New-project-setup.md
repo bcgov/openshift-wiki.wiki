@@ -1,4 +1,4 @@
-#Request Project Set
+# Request Project Set
 
 Prior to this step is a manual/human step that involves a team lead / sponsor communicating with the DevOps team and having their project/app/product accepted for deployment on the DevOps platform.
 
