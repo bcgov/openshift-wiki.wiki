@@ -15,6 +15,13 @@
 * Container Native Storage
   * CNS (https://github.com/BCDevOps/openshift-wiki/wiki/Container-Native-Storage-(CNS))
 * How-To's
+  * SSL
+    * [How-to: Crete a self-signed certificate](https://github.com/BCDevOps/openshift-wiki/blob/master/docs/SSLCerts/CreateSelfSignedCert.md)
+    * [How-to: Generate a Certificate Signing Request - CSR](https://github.com/BCDevOps/openshift-wiki/blob/master/docs/SSLCerts/GenerateCertificateSigningRequest.md)
+
+How-to: Crete a self-signed certificate
+
+
   * Persistent storage
     * [Increase PVC claim size, ie persistent storage space] (https://github.com/agehlers/pathfinder/wiki/Increase-PVC-claim-size-persistent-storage-space)
   * Pod to Pod communication through OpenShift internal DNS
