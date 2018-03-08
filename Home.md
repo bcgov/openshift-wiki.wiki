@@ -31,6 +31,7 @@
 * Postgresql
   * [ERROR: Unexpected data beyond EOF](https://github.com/BCDevOps/openshift-wiki/wiki/Postgresql---unexpected-data-beyond-EOF-in-block)
   * [Postgres does not startup](https://github.com/BCDevOps/openshift-wiki/wiki/Postgres-does-not-start-up---claiming-an-instance-of-server-is-already-running)
+  * [Postgres Database Backup and Restore](https://github.com/bcgov/tfrs/wiki/Postgresql-Database-Backup-and-Restore)
 * Jenkins Image
   * [Switch to new image](/agehlers/pathfinder/wiki/Jenkins-Image-switch-to-Jenkins:2)
 * Jenkins Issues
