@@ -3,7 +3,8 @@ Author: Leo Lou (DataBC)
 # API Management Services.
  
 ## Current gateway status
-In PRODUCTION, here are APIs already published https://catalogue.data.gov.bc.ca/dataset?tags=API
+* APIs already behind GW https://catalogue.data.gov.bc.ca/dataset?tags=API
+* BCGOV API registry (API published under OpenAPI Specs) https://catalogue.data.gov.bc.ca/group/bc-government-api-registry
 
 ## Service overview
 * https://github.com/bcgov/gwa/wiki/Developer-Guide
@@ -14,7 +15,7 @@ Published https://github.com/bcgov/api-specs
 
 ## Kong (https://github.com/kong/kong) API gateway 
 Used for common logic like rate-limit, app2app authentication like apiKeys, token, keycloak oidc.etc
-Current Kong Cluster version=> kong-ce.0.12.1
+Current Kong Cluster version=> kong-ce.0.12.3
  
 ## Samples
 * DataBC demo, this site https://data.gov.bc.ca/ is entirely driven by API https://dbcfeeds.api.gov.bc.ca/ no db backend
