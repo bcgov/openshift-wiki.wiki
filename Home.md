@@ -50,6 +50,8 @@
   * [Add Email notification to jenkins pipeline](/agehlers/pathfinder/wiki/Sending-email-from-Jenkins-pipeline)
   * [Best Practices](/agehlers/pathfinder/wiki/Best-Practice-for-Jenkins-Pipelines)
   * [Pipeline stuck](/agehlers/pathfinder/wiki/Openshift-Jenkins---Pipeline-build-stuck)
+* Jenkins Jobs
+  * [Automate GitHub repo tasks using Jenkins](https://github.com/BCDevOps/openshift-wiki/wiki/Automate-GitHub-tasks-using-Jenkins)
 * Mounting Storage Issues
   * [Cannot mount pv, glusterfs endpoint/service gone](/agehlers/pathfinder/wiki/Glusterfs-cluster-app-missing)
 * New Project Setup
