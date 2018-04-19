@@ -5,6 +5,7 @@ Author: Leo Lou (DataBC)
 ## Current gateway status
 * APIs already behind GW https://catalogue.data.gov.bc.ca/dataset?tags=API
 * BCGOV API registry (API published under OpenAPI Specs) https://catalogue.data.gov.bc.ca/group/bc-government-api-registry
+* enabled for wildcard TLS+SNI for *.api.gov.bc.ca
 
 ## Service overview
 * https://github.com/bcgov/gwa/wiki/Developer-Guide
