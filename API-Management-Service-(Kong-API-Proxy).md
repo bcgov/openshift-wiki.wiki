@@ -6,6 +6,9 @@ Author: Leo Lou (DataBC)
 * APIs already behind GW https://catalogue.data.gov.bc.ca/dataset?tags=API
 * BCGOV API registry (API published under OpenAPI Specs) https://catalogue.data.gov.bc.ca/group/bc-government-api-registry
 * enabled for wildcard TLS+SNI for ```*.api.gov.bc.ca```
+* current Gateway backend - Kong (https://github.com/kong/kong) API gateway 
+  * Used for common logic like rate-limit, app2app authentication like apiKeys, token, keycloak oidc.etc
+  * Current Kong Cluster version=> kong-ce.0.12.3
 
 ## Service overview
 * https://github.com/bcgov/gwa/wiki/Developer-Guide
@@ -13,10 +16,6 @@ Author: Leo Lou (DataBC)
 
 ## OpenAPI specs 
 Published https://github.com/bcgov/api-specs
-
-## Kong (https://github.com/kong/kong) API gateway 
-Used for common logic like rate-limit, app2app authentication like apiKeys, token, keycloak oidc.etc
-Current Kong Cluster version=> kong-ce.0.12.3
  
 ## Samples
 * DataBC demo, this site https://data.gov.bc.ca/ is entirely driven by API https://dbcfeeds.api.gov.bc.ca/ no db backend
