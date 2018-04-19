@@ -29,3 +29,4 @@ Published https://github.com/bcgov/api-specs
 ## Roadmap and future development,
 * OpenAPI Specs is version 3
 *  UI (GWA), you are welcome to connect with us directly if you need specific features assume we don’t have already, also welcome to contribute, the source code is internal at the moment and we are working with IP office to make it OSS if possible.   
+* IP Anonymous for API/Pods behind Gateway 
