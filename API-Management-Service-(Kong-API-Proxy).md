@@ -9,12 +9,15 @@ Author: Leo Lou (DataBC)
 * current Gateway backend - Kong (https://github.com/kong/kong) API gateway 
   * Used for common logic like rate-limit, app2app authentication like apiKeys, token, keycloak oidc.etc
   * Current Kong Cluster version=> kong-ce.0.12.3
+* it's built as microservices architecture and all components are open sourced
+here is the lists of all repos 
+https://github.com/bcgov?utf8=%E2%9C%93&q=gwa&type=&language=
 
 ## Service overview
 * https://github.com/bcgov/gwa/wiki/Developer-Guide
 * https://catalogue.data.gov.bc.ca/dataset/api-gateway-administration
 
-## OpenAPI specs 
+## OpenAPI specs 3+
 Published https://github.com/bcgov/api-specs
  
 ## Samples
@@ -27,6 +30,5 @@ Published https://github.com/bcgov/api-specs
 * Kong Cluster Production is running on a mixed of RHEL VMs and Physical Servers across from Kamloops and Calgary datacenter.
  
 ## Roadmap and future development,
-* OpenAPI Specs is version 3
-*  UI (GWA), you are welcome to connect with us directly if you need specific features assume we don’t have already, also welcome to contribute, the source code is internal at the moment and we are working with IP office to make it OSS if possible.   
+* [Development Status, Bugs Reports, New Feature Requests](https://github.com/bcgov/gwa#boards?repos=78794616,135350893,135510604,135498841) on Github ([ZenHub](https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd) extension required for KANBAN) 
 * IP Anonymous for API/Pods behind Gateway 
