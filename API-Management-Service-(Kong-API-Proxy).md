@@ -1,0 +1,1 @@
+[here](https://github.com/BCDevOps/openshift-wiki/wiki/API-Management-Service-(Kong-Service-Mesh))
