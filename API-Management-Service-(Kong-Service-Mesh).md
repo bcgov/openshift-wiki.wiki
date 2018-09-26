@@ -8,7 +8,7 @@ Author: Leo Lou (DataBC)
 * enabled for wildcard TLS+SNI for ```*.api.gov.bc.ca```
 * current Gateway backend - Kong (https://github.com/kong/kong) API gateway 
   * Used for common logic like rate-limit, app2app authentication like apiKeys, token, keycloak oidc.etc
-  * Current Kong Cluster version=> kong-ce.0.12.3
+  * Current Kong Cluster version=> kong-ce.0.14.1
 * it's built as microservices architecture and all components are open sourced
 here is the lists of all repos 
 https://github.com/bcgov?utf8=%E2%9C%93&q=gwa&type=&language=
