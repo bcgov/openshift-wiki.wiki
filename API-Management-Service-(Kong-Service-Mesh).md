@@ -24,7 +24,7 @@ Published https://github.com/bcgov/api-specs
 * DataBC demo, this site https://data.gov.bc.ca/ is entirely driven by API https://dbcfeeds.api.gov.bc.ca/ no db backend
 * external client production API https://www.workbc.ca/api, WorkBC manage and host their own API but proxy via our gateway for common features like ratelimit, SSL,
  
-## Hooks with OCP
+## Hooks with OCP/OKD
 * current Kong cluster is running parallel with OCP Kamloops cluster in Zone D plus RRDNS across from Kamloops/Calgary Datacenter
 * backend API, you can host your API anywhere, e.g. OCP Kamloops cluster
 * Kong Cluster Production is running on a mixed of RHEL VMs and Physical Servers across from Kamloops and Calgary datacenter.
@@ -32,3 +32,4 @@ Published https://github.com/bcgov/api-specs
 ## Roadmap and future development,
 * [Development Status, Bugs Reports, New Feature Requests](https://github.com/bcgov/gwa#boards?repos=78794616,135350893,135510604,135498841) on Github ([ZenHub](https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd) extension required for KANBAN) 
 * IP Anonymous for API/Pods behind Gateway 
+* PROXY_PROTOCOL support on OCP/OKD
