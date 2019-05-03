@@ -1,1 +1,1 @@
-[here](https://github.com/BCDevOps/openshift-wiki/wiki/API-Management-Service-(Kong-Service-Mesh))
+[here](https://developer.gov.bc.ca/Developer-Tools/API-Gateway-(powered-by-Kong-CE))
