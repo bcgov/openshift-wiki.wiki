@@ -9,7 +9,7 @@ Override the default OpenShift cluster HA-proxy session timeout for your applica
 
 Example:
 
-oc annotate route jenkins --overwrite haproxy.router.openshift.io/timeout=180s
+`oc annotate route jenkins --overwrite haproxy.router.openshift.io/timeout=180s`
 
 This will set the session timeout for jenkins to 3 minutes 
 
