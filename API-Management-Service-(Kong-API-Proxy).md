@@ -1,1 +1,1 @@
-[here](https://developer.gov.bc.ca/Developer-Tools/API-Gateway-(powered-by-Kong-CE))
+moved to [here](https://developer.gov.bc.ca/Developer-Tools/API-Gateway-(powered-by-Kong-CE))
